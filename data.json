@@ -1,0 +1,109 @@
+{
+  "techStack": [
+    {
+      "id": 1,
+      "name": "MongoDB",
+      "description": "A source-available cross-platform document-oriented database program",
+      "category": "Database",
+      "icon": "database"
+    },
+    {
+      "id": 2,
+      "name": "Node.js",
+      "description": "An open-source, cross-platform, JavaScript runtime environment",
+      "category": "Runtime",
+      "icon": "server"
+    },
+    {
+      "id": 3,
+      "name": "Express",
+      "description": "A back-end web application framework for Node.js",
+      "category": "Framework",
+      "icon": "framework"
+    },
+    {
+      "id": 4,
+      "name": "React Native",
+      "description": "A cross-platform framework for building native apps using React",
+      "category": "Framework",
+      "icon": "mobile"
+    },
+    {
+      "id": 5,
+      "name": "JavaScript",
+      "description": "A programming language that conforms to the ECMAScript specification",
+      "category": "Language",
+      "icon": "code"
+    },
+    {
+      "id": 6,
+      "name": "Nginx",
+      "description": "A web server that can also be used as a reverse proxy, load balancer, and HTTP cache",
+      "category": "Server",
+      "icon": "server"
+    },
+    {
+      "id": 7,
+      "name": "Confluence",
+      "description": "A web-based corporate wiki developed by Atlassian",
+      "category": "Collaboration",
+      "icon": "collaboration"
+    },
+    {
+      "id": 8,
+      "name": "Kafka",
+      "description": "A distributed event streaming platform capable of handling trillions of events a day",
+      "category": "Streaming",
+      "icon": "stream"
+    }
+  ],
+  "dynamicElements": [
+    {
+      "id": 1,
+      "title": "DeepTech Innovation",
+      "content": "DeepTech refers to technologies based on substantial scientific advances and engineering innovations",
+      "action": "Learn More",
+      "type": "info"
+    },
+    {
+      "id": 2,
+      "title": "Research-Driven Development",
+      "content": "Our approach combines cutting-edge research with practical application",
+      "action": "Explore",
+      "type": "feature"
+    },
+    {
+      "id": 3,
+      "title": "Psychology in EdTech",
+      "content": "DeepThought has researched Psychology to develop a new way of building EdTech applications",
+      "action": "Discover",
+      "type": "research"
+    }
+  ],
+  "navigation": [
+    {
+      "id": 1,
+      "name": "Home",
+      "path": "#home",
+      "icon": "home"
+    },
+    {
+      "id": 2,
+      "name": "About",
+      "path": "#about",
+      "icon": "info"
+    },
+    {
+      "id": 3,
+      "name": "Services",
+      "path": "#services",
+      "icon": "service"
+    },
+    {
+      "id": 4,
+      "name": "Contact",
+      "path": "#contact",
+      "icon": "contact"
+    }
+  ]
+}
